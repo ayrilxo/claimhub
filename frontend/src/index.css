@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-50: #eef2f8;
+  --color-navy-100: #d9e1ee;
+  --color-navy-200: #b3c2dc;
+  --color-navy-300: #8099c2;
+  --color-navy-400: #4f6e9f;
+  --color-navy-500: #2f4e7e;
+  --color-navy-600: #243f69;
+  --color-navy-700: #1c3254;
+  --color-navy-800: #172842;
+  --color-navy-900: #121f33;
+  --color-navy-950: #0b1422;
+
+  --color-steel-50: #f0f6fa;
+  --color-steel-100: #dceaf3;
+  --color-steel-200: #b9d4e7;
+  --color-steel-300: #8db7d5;
+  --color-steel-400: #5f98c1;
+  --color-steel-500: #4682b4;
+  --color-steel-600: #36688f;
+  --color-steel-700: #2d5677;
+  --color-steel-800: #274862;
+  --color-steel-900: #233d52;
+
+  --color-warm-50: #faf8f5;
+}
+
+@layer base {
+  html {
+    @apply bg-warm-50 text-gray-900 antialiased;
+  }
+
+  body {
+    @apply text-sm;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-steel-500;
+  }
+
+  /* Tailwind 4 gives buttons the default cursor */
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
